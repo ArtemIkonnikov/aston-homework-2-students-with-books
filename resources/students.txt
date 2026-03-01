@@ -1,0 +1,8 @@
+Jon Snow
+Dune,1965,688;A Game of Thrones,1996,694;Harry Potter and the Deathly Hallows,2007,607;The Call of Cthulhu,1928,40;The Hitchhiker's Guide to the Galaxy,1979,224
+
+エレン イェーガ
+Naruto,1999,192;Attack on Titan,2009,224;Made in Abyss,2012,192;Death Note,2003,200;Fullmetal Alchemist,2001,192
+
+Родион Раскольников
+Мир и Война,1869,1225;Moby-Dick,1851,635;Преступление и наказание,1866,671;Братья Карамазовы,1880,824;Don Quixote,1605,863
